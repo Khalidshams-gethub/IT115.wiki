@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Windows XP and Vista</title>
 </head>
 <body>
   <h1>Windows XP and Windows Vista</h1>
