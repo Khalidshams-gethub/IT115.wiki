@@ -11,7 +11,7 @@ Welcome to the IT115 wiki!
   <h2>By: Khalid Shams</h2>
 
   <h2>Windows XP</h2>
-  <img src="https://www.citypng.com/public/uploads/preview/microsoft-windows-xp-logo-image-png-11639648620zjzqzqzqzq.png" alt="Windows XP Logo" width="200">
+  <img src="https://newsroom.unl.edu/announce/files/file36617.jpg" alt="Windows XP Logo" width="200">
   <p>Windows XP was a major turning point for Microsoft. Released on October 25th, 2001, it marked the shift toward a more stable, user-friendly experience for both home and professional users.</p>
 
   <h3>Why was it so important?</h3>
