@@ -1,4 +1,3 @@
-Welcome to the IT115 wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
