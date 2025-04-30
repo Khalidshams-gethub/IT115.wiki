@@ -29,7 +29,7 @@ Welcome to the IT115 wiki!
   <p>Because of its performance and reliability, Windows XP became one of the most widely used operating systems in history, dominating the early 2000s and staying relevant for over a decade.</p>
 
   <h2>Windows Vista</h2>
-  <img src="" alt="Windows Vista Logo" width="200">
+  <img src="https://bpb-us-w2.wpmucdn.com/blog.smu.edu/dist/0/141/files/2017/04/windows-vista-logo.jpg" alt="Windows Vista Logo" width="200">
   <p>Windows Vista was released on January 30th, 2007. It was intended to be a major leap forward in design and security after the long run of XP.</p>
 
   <h3>What made it different?</h3>
