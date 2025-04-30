@@ -16,10 +16,10 @@
   <p>Windows XP was built on the Windows NT core, which was more secure and stable than the older DOS-based systems. It brought a modern Graphical User Interface (GUI) with the famous “Luna” theme. It also allowed for faster user switching, better networking, and system restore capabilities.</p>
 
   <p>Other features included:
-     1: Remote Desktop access
-     2: Plug and Play device support
-     3: Internet Explorer 6 integration
-     4: Improved multimedia capabilities
+    <br> 1: Remote Desktop access
+    <br> 2: Plug and Play device support
+    <br> 3: Internet Explorer 6 integration
+    <br> 4: Improved multimedia capabilities
   </p>
 
   <p>Because of its performance and reliability, Windows XP became one of the most widely used operating systems in history, dominating the early 2000s and staying relevant for over a decade.</p>
