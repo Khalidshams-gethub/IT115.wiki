@@ -34,11 +34,9 @@
   <p>Vista introduced the Aero interface, which gave the operating system a translucent, glass-like appearance. It also featured stronger security with User Account Control (UAC), and built-in anti-spyware with Windows Defender.</p>
 
   <p>Other things included:
-    <ul>
-      <li>Windows Sidebar with live widgets</li>
-      <li>Enhanced search in the Start Menu</li>
-      <li>Improved support for newer hardware and drivers</li>
-    </ul>
+      1: Windows Sidebar with live widgets</li>
+      2: Enhanced search in the Start Menu</li>
+      3: Improved support for newer hardware and drivers</li>
   </p>
 
   <p>Although Vista was visually impressive, it was criticized for high system requirements and software compatibility issues. However, it laid the groundwork for the more successful Windows 7 that followed.</p>
